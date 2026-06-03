@@ -13,5 +13,16 @@
 7. Created a GitHub account.
 8. Created a public GitHub Repository named "100Hires-portfolio-project".
 9. Created and updated this README file.
+10. Committed changes to the GitHub repository. 
 ## Challenges Encountered
-### As a first-time Cursor user, I initially had difficulty understanding the difference between the Home/Agent view and the Workspace view. I explored both interfaces and learned how to navigate them. 
+### Cursor Interface Navigation
+As a first-time Cursor user, I initially had difficulty understanding the difference between the Home/Agent view and the Workspace view. I explored both interfaces and learned how to navigate them. 
+### Marketplace Access
+The Extensions Marketplace initially loaded very slowly. After restarting Cursor and reopening the application, I was able to access the Marketplace successfully. 
+### Claude Code Authentication 
+Claude Code required browser-based authentication through Anthropic. I followed the authorization flow and verified that the extension was available and usable within Cursor. 
+### Git Setup 
+While using Cursor, I learned that Git was not installed on my laptop. I had created my GitHub repository through the web interface, so I was still able to complete the repository setup and README documentation while identifying Git as a tool that would be needed for local repository workflows. 
+### Codex Installation 
+I attempted to install Codex but was unable to complete the setup. I investigated the issue and documented it as an area for further troubleshooting. 
+## What I Learned 
