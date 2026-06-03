@@ -26,3 +26,4 @@ While using Cursor, I learned that Git was not installed on my laptop. I had cre
 ### Codex Installation 
 I attempted to install Codex but was unable to complete the setup. I investigated the issue and documented it as an area for further troubleshooting. 
 ## What I Learned 
+This setup process helped me become more familiar with GitHub repositories, Cursor IDE, AI-assisted development tools, troubleshooting technical issues, and clearly documenting work. I also learned the importance of identifying dependencies, following technical documentation, and independently researching solutions when encountering unfamiliar tools.
