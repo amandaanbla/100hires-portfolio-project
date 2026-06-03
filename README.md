@@ -1,4 +1,4 @@
-# 100hires-portfolio-project
+# 100hires Portfolio Project
 ## Tools Installed
 - Cursor IDE
 - Claude Code Extension
