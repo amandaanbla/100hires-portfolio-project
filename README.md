@@ -2,7 +2,7 @@
 ## Tools Installed
 - Cursor IDE
 - Claude Code Extension
-- Git Hub
+- GitHub
 ## Steps Completed 
 1. Installed Cursor IDE.
 2. Logged Into Cursor.
@@ -22,7 +22,7 @@ The Extensions Marketplace initially loaded very slowly. After restarting Cursor
 ### Claude Code Authentication 
 Claude Code required browser-based authentication through Anthropic. I followed the authorization flow and verified that the extension was available and usable within Cursor. 
 ### Git Setup 
-While using Cursor, I learned that Git was not installed on my laptop. I had created my GitHub repository through the web interface, so I was still able to complete the repository setup and README documentation while identifying Git as a tool that would be needed for local repository workflows. 
+While using Cursor, I learned that Git was not installed on my laptop. I created my GitHub repository through the web interface, so I was still able to complete the repository setup and README documentation while identifying Git as a tool that would be needed for local repository workflows. 
 ### Codex Installation 
 I attempted to install Codex but was unable to complete the setup. I investigated the issue and documented it as an area for further troubleshooting. 
 ## What I Learned 
